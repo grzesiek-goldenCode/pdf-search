@@ -5,3 +5,8 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+module.exports = {
+  experimental: {
+    serverComponentsExternalPackages: ["pdf-parse"],
+  },
+};
